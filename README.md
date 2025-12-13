@@ -1,6 +1,186 @@
 
 # nse-sec-bhavdata-full
 
+## December 2025
+
+| No | Date | Day | CSV | Markdown |
+| ---- | ---- | ---- | ---- | ---- |
+| 1 | 2025-12-01 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-12-01.csv)<br>342 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-01.md)<br>397 kB |
+| 2 | 2025-12-02 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-12-02.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-02.md)<br>392 kB |
+| 3 | 2025-12-03 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-12-03.csv)<br>341 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-03.md)<br>395 kB |
+| 4 | 2025-12-04 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-12-04.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-04.md)<br>393 kB |
+| 5 | 2025-12-05 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-12-05.csv)<br>337 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-05.md)<br>391 kB |
+| 6 | 2025-12-07 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-12-07.csv)<br>337 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-07.md)<br>391 kB |
+| 7 | 2025-12-08 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-12-08.csv)<br>345 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-08.md)<br>399 kB |
+| 8 | 2025-12-09 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-12-09.csv)<br>341 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-09.md)<br>395 kB |
+| 9 | 2025-12-10 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-12-10.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-10.md)<br>393 kB |
+| 10 | 2025-12-11 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-12-11.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-12-11.md)<br>392 kB |
+
+
+
+## November 2025
+
+| No | Date | Day | CSV | Markdown |
+| ---- | ---- | ---- | ---- | ---- |
+| 1 | 2025-11-02 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-11-02.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-02.md)<br>391 kB |
+| 2 | 2025-11-03 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-11-03.csv)<br>340 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-03.md)<br>393 kB |
+| 3 | 2025-11-04 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-11-04.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-04.md)<br>392 kB |
+| 4 | 2025-11-05 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-11-05.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-05.md)<br>392 kB |
+| 5 | 2025-11-06 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-11-06.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-06.md)<br>393 kB |
+| 6 | 2025-11-07 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-11-07.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-07.md)<br>391 kB |
+| 7 | 2025-11-09 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-11-09.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-09.md)<br>391 kB |
+| 8 | 2025-11-10 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-11-10.csv)<br>341 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-10.md)<br>395 kB |
+| 9 | 2025-11-11 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-11-11.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-11.md)<br>393 kB |
+| 10 | 2025-11-12 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-11-12.csv)<br>340 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-12.md)<br>393 kB |
+| 11 | 2025-11-13 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-11-13.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-13.md)<br>393 kB |
+| 12 | 2025-11-14 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-11-14.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-14.md)<br>393 kB |
+| 13 | 2025-11-16 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-11-16.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-16.md)<br>393 kB |
+| 14 | 2025-11-17 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-11-17.csv)<br>344 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-17.md)<br>398 kB |
+| 15 | 2025-11-18 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-11-18.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-18.md)<br>393 kB |
+| 16 | 2025-11-19 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-11-19.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-19.md)<br>393 kB |
+| 17 | 2025-11-20 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-11-20.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-20.md)<br>392 kB |
+| 18 | 2025-11-21 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-11-21.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-21.md)<br>391 kB |
+| 19 | 2025-11-23 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-11-23.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-23.md)<br>391 kB |
+| 20 | 2025-11-24 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-11-24.csv)<br>342 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-24.md)<br>396 kB |
+| 21 | 2025-11-25 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-11-25.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-25.md)<br>392 kB |
+| 22 | 2025-11-26 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-11-26.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-26.md)<br>392 kB |
+| 23 | 2025-11-27 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-11-27.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-27.md)<br>392 kB |
+| 24 | 2025-11-28 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-11-28.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-28.md)<br>392 kB |
+| 25 | 2025-11-30 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-11-30.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-11-30.md)<br>392 kB |
+
+
+
+## October 2025
+
+| No | Date | Day | CSV | Markdown |
+| ---- | ---- | ---- | ---- | ---- |
+| 1 | 2025-10-01 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-01.csv)<br>334 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-01.md)<br>387 kB |
+| 2 | 2025-10-03 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-10-03.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-03.md)<br>392 kB |
+| 3 | 2025-10-05 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-10-05.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-05.md)<br>392 kB |
+| 4 | 2025-10-06 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-10-06.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-06.md)<br>393 kB |
+| 5 | 2025-10-07 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-07.csv)<br>336 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-07.md)<br>390 kB |
+| 6 | 2025-10-08 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-08.csv)<br>337 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-08.md)<br>390 kB |
+| 7 | 2025-10-09 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-10-09.csv)<br>337 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-09.md)<br>390 kB |
+| 8 | 2025-10-10 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-10-10.csv)<br>336 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-10.md)<br>389 kB |
+| 9 | 2025-10-12 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-10-12.csv)<br>336 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-12.md)<br>389 kB |
+| 10 | 2025-10-13 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-10-13.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-13.md)<br>391 kB |
+| 11 | 2025-10-14 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-14.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-14.md)<br>393 kB |
+| 12 | 2025-10-15 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-15.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-15.md)<br>391 kB |
+| 13 | 2025-10-16 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-10-16.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-16.md)<br>393 kB |
+| 14 | 2025-10-17 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-10-17.csv)<br>336 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-17.md)<br>390 kB |
+| 15 | 2025-10-19 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-10-19.csv)<br>336 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-19.md)<br>390 kB |
+| 16 | 2025-10-20 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-10-20.csv)<br>341 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-20.md)<br>395 kB |
+| 17 | 2025-10-21 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-21.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-21.md)<br>377 kB |
+| 18 | 2025-10-22 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-22.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-22.md)<br>377 kB |
+| 19 | 2025-10-23 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-10-23.csv)<br>340 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-23.md)<br>394 kB |
+| 20 | 2025-10-24 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-10-24.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-24.md)<br>391 kB |
+| 21 | 2025-10-26 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-10-26.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-26.md)<br>391 kB |
+| 22 | 2025-10-27 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-10-27.csv)<br>343 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-27.md)<br>397 kB |
+| 23 | 2025-10-28 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-28.csv)<br>340 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-28.md)<br>394 kB |
+| 24 | 2025-10-29 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-10-29.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-29.md)<br>392 kB |
+| 25 | 2025-10-30 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-10-30.csv)<br>337 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-30.md)<br>391 kB |
+| 26 | 2025-10-31 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-10-31.csv)<br>338 kB | [MD](2025/nse-sec-bhavdata-full-2025-10-31.md)<br>391 kB |
+
+
+
+## September 2025
+
+| No | Date | Day | CSV | Markdown |
+| ---- | ---- | ---- | ---- | ---- |
+| 1 | 2025-09-01 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-09-01.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-01.md)<br>385 kB |
+| 2 | 2025-09-02 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-02.csv)<br>329 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-02.md)<br>382 kB |
+| 3 | 2025-09-03 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-03.csv)<br>331 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-03.md)<br>383 kB |
+| 4 | 2025-09-04 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-09-04.csv)<br>331 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-04.md)<br>384 kB |
+| 5 | 2025-09-05 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-09-05.csv)<br>329 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-05.md)<br>382 kB |
+| 6 | 2025-09-07 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-09-07.csv)<br>329 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-07.md)<br>382 kB |
+| 7 | 2025-09-08 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-09-08.csv)<br>333 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-08.md)<br>386 kB |
+| 8 | 2025-09-09 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-09.csv)<br>330 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-09.md)<br>383 kB |
+| 9 | 2025-09-10 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-10.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-10.md)<br>385 kB |
+| 10 | 2025-09-11 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-09-11.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-11.md)<br>384 kB |
+| 11 | 2025-09-12 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-09-12.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-12.md)<br>385 kB |
+| 12 | 2025-09-14 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-09-14.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-14.md)<br>385 kB |
+| 13 | 2025-09-15 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-09-15.csv)<br>336 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-15.md)<br>389 kB |
+| 14 | 2025-09-16 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-16.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-16.md)<br>385 kB |
+| 15 | 2025-09-17 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-17.csv)<br>335 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-17.md)<br>388 kB |
+| 16 | 2025-09-18 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-09-18.csv)<br>333 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-18.md)<br>385 kB |
+| 17 | 2025-09-19 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-09-19.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-19.md)<br>385 kB |
+| 18 | 2025-09-21 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-09-21.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-21.md)<br>385 kB |
+| 19 | 2025-09-22 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-09-22.csv)<br>339 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-22.md)<br>392 kB |
+| 20 | 2025-09-23 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-23.csv)<br>333 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-23.md)<br>385 kB |
+| 21 | 2025-09-24 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-24.csv)<br>333 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-24.md)<br>386 kB |
+| 22 | 2025-09-25 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-09-25.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-25.md)<br>384 kB |
+| 23 | 2025-09-26 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-09-26.csv)<br>334 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-26.md)<br>387 kB |
+| 24 | 2025-09-28 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-09-28.csv)<br>334 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-28.md)<br>387 kB |
+| 25 | 2025-09-29 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-09-29.csv)<br>336 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-29.md)<br>389 kB |
+| 26 | 2025-09-30 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-09-30.csv)<br>332 kB | [MD](2025/nse-sec-bhavdata-full-2025-09-30.md)<br>385 kB |
+
+
+
+## August 2025
+
+| No | Date | Day | CSV | Markdown |
+| ---- | ---- | ---- | ---- | ---- |
+| 1 | 2025-08-01 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-08-01.csv)<br>322 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-01.md)<br>373 kB |
+| 2 | 2025-08-03 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-08-03.csv)<br>322 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-03.md)<br>373 kB |
+| 3 | 2025-08-04 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-08-04.csv)<br>326 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-04.md)<br>378 kB |
+| 4 | 2025-08-05 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-08-05.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-05.md)<br>374 kB |
+| 5 | 2025-08-06 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-08-06.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-06.md)<br>377 kB |
+| 6 | 2025-08-07 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-08-07.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-07.md)<br>375 kB |
+| 7 | 2025-08-08 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-08-08.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-08.md)<br>376 kB |
+| 8 | 2025-08-10 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-08-10.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-10.md)<br>376 kB |
+| 9 | 2025-08-11 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-08-11.csv)<br>327 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-11.md)<br>379 kB |
+| 10 | 2025-08-12 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-08-12.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-12.md)<br>375 kB |
+| 11 | 2025-08-13 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-08-13.csv)<br>324 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-13.md)<br>376 kB |
+| 12 | 2025-08-14 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-08-14.csv)<br>322 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-14.md)<br>373 kB |
+| 13 | 2025-08-17 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-08-17.csv)<br>322 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-17.md)<br>373 kB |
+| 14 | 2025-08-18 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-08-18.csv)<br>330 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-18.md)<br>383 kB |
+| 15 | 2025-08-19 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-08-19.csv)<br>327 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-19.md)<br>379 kB |
+| 16 | 2025-08-20 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-08-20.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-20.md)<br>376 kB |
+| 17 | 2025-08-21 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-08-21.csv)<br>326 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-21.md)<br>378 kB |
+| 18 | 2025-08-22 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-08-22.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-22.md)<br>377 kB |
+| 19 | 2025-08-24 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-08-24.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-24.md)<br>377 kB |
+| 20 | 2025-08-25 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-08-25.csv)<br>329 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-25.md)<br>381 kB |
+| 21 | 2025-08-26 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-08-26.csv)<br>328 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-26.md)<br>380 kB |
+| 22 | 2025-08-28 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-08-28.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-28.md)<br>377 kB |
+| 23 | 2025-08-29 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-08-29.csv)<br>327 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-29.md)<br>378 kB |
+| 24 | 2025-08-31 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-08-31.csv)<br>327 kB | [MD](2025/nse-sec-bhavdata-full-2025-08-31.md)<br>378 kB |
+
+
+
+## July 2025
+
+| No | Date | Day | CSV | Markdown |
+| ---- | ---- | ---- | ---- | ---- |
+| 1 | 2025-07-01 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-01.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-01.md)<br>372 kB |
+| 2 | 2025-07-02 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-02.csv)<br>322 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-02.md)<br>373 kB |
+| 3 | 2025-07-03 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-07-03.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-03.md)<br>372 kB |
+| 4 | 2025-07-04 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-07-04.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-04.md)<br>372 kB |
+| 5 | 2025-07-06 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-07-06.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-06.md)<br>372 kB |
+| 6 | 2025-07-07 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-07-07.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-07.md)<br>374 kB |
+| 7 | 2025-07-08 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-08.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-08.md)<br>372 kB |
+| 8 | 2025-07-09 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-09.csv)<br>322 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-09.md)<br>373 kB |
+| 9 | 2025-07-10 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-07-10.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-10.md)<br>372 kB |
+| 10 | 2025-07-11 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-07-11.csv)<br>320 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-11.md)<br>371 kB |
+| 11 | 2025-07-13 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-07-13.csv)<br>320 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-13.md)<br>371 kB |
+| 12 | 2025-07-14 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-07-14.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-14.md)<br>376 kB |
+| 13 | 2025-07-15 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-15.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-15.md)<br>374 kB |
+| 14 | 2025-07-16 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-16.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-16.md)<br>374 kB |
+| 15 | 2025-07-17 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-07-17.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-17.md)<br>374 kB |
+| 16 | 2025-07-18 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-07-18.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-18.md)<br>374 kB |
+| 17 | 2025-07-20 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-07-20.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-20.md)<br>374 kB |
+| 18 | 2025-07-21 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-07-21.csv)<br>324 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-21.md)<br>376 kB |
+| 19 | 2025-07-22 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-22.csv)<br>324 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-22.md)<br>375 kB |
+| 20 | 2025-07-23 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-23.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-23.md)<br>374 kB |
+| 21 | 2025-07-24 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-07-24.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-24.md)<br>374 kB |
+| 22 | 2025-07-25 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-07-25.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-25.md)<br>372 kB |
+| 23 | 2025-07-27 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-07-27.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-27.md)<br>372 kB |
+| 24 | 2025-07-28 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-07-28.csv)<br>325 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-28.md)<br>377 kB |
+| 25 | 2025-07-29 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-29.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-29.md)<br>372 kB |
+| 26 | 2025-07-30 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-07-30.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-30.md)<br>372 kB |
+| 27 | 2025-07-31 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-07-31.csv)<br>322 kB | [MD](2025/nse-sec-bhavdata-full-2025-07-31.md)<br>373 kB |
+
+
+
 ## June 2025
 
 | No | Date | Day | CSV | Markdown |
@@ -11,6 +191,26 @@
 | 4 | 2025-06-04 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-06-04.csv)<br>317 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-04.md)<br>368 kB |
 | 5 | 2025-06-05 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-06-05.csv)<br>318 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-05.md)<br>368 kB |
 | 6 | 2025-06-06 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-06-06.csv)<br>319 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-06.md)<br>369 kB |
+| 7 | 2025-06-08 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-06-08.csv)<br>319 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-08.md)<br>369 kB |
+| 8 | 2025-06-09 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-06-09.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-09.md)<br>374 kB |
+| 9 | 2025-06-10 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-06-10.csv)<br>320 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-10.md)<br>370 kB |
+| 10 | 2025-06-11 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-06-11.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-11.md)<br>372 kB |
+| 11 | 2025-06-12 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-06-12.csv)<br>319 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-12.md)<br>369 kB |
+| 12 | 2025-06-13 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-06-13.csv)<br>318 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-13.md)<br>368 kB |
+| 13 | 2025-06-15 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-06-15.csv)<br>318 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-15.md)<br>368 kB |
+| 14 | 2025-06-16 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-06-16.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-16.md)<br>372 kB |
+| 15 | 2025-06-17 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-06-17.csv)<br>317 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-17.md)<br>368 kB |
+| 16 | 2025-06-18 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-06-18.csv)<br>318 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-18.md)<br>368 kB |
+| 17 | 2025-06-19 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-06-19.csv)<br>318 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-19.md)<br>369 kB |
+| 18 | 2025-06-20 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-06-20.csv)<br>317 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-20.md)<br>368 kB |
+| 19 | 2025-06-22 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-06-22.csv)<br>317 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-22.md)<br>368 kB |
+| 20 | 2025-06-23 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-06-23.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-23.md)<br>372 kB |
+| 21 | 2025-06-24 | Tuesday | [CSV](2025/nse-sec-bhavdata-full-2025-06-24.csv)<br>319 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-24.md)<br>369 kB |
+| 22 | 2025-06-25 | Wednesday | [CSV](2025/nse-sec-bhavdata-full-2025-06-25.csv)<br>319 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-25.md)<br>370 kB |
+| 23 | 2025-06-26 | Thursday | [CSV](2025/nse-sec-bhavdata-full-2025-06-26.csv)<br>319 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-26.md)<br>370 kB |
+| 24 | 2025-06-27 | Friday | [CSV](2025/nse-sec-bhavdata-full-2025-06-27.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-27.md)<br>372 kB |
+| 25 | 2025-06-29 | Sunday | [CSV](2025/nse-sec-bhavdata-full-2025-06-29.csv)<br>321 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-29.md)<br>372 kB |
+| 26 | 2025-06-30 | Monday | [CSV](2025/nse-sec-bhavdata-full-2025-06-30.csv)<br>323 kB | [MD](2025/nse-sec-bhavdata-full-2025-06-30.md)<br>375 kB |
 
 
 
